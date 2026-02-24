@@ -1,0 +1,109 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    text-size-adjust: none;
+     -webkit-text-size-adjust: none;
+     text-size-adjust: none;
+}
+
+body{
+    background-color: #0f172a;
+    color: #f1fff9;
+    accent-color: #3b82f6;
+}
+html{
+    scroll-behavior: smooth;
+}
+.heading{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    margin-bottom: 3rem;
+}
+a{
+    text-decoration: none;
+    color: inherit;
+    size: 20rem;
+    font-size: 20px;
+
+}
+.homepageList{
+    text-decoration: none;
+    list-style: none;
+    display :flex;
+    justify-content: space-around;
+    align-items: ends;
+    gap: 2rem;
+}
+
+.bigHeading{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+    padding-top:  51rem; ;
+    margin: 2rem;
+    background-image: url("Screenshot 2026-02-23 182218.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height:95vh;
+
+    margin: 0;
+}
+.bigHeading p{
+    font-size: 7rem;
+    color: aqua;
+}
+/* .course{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+    padding: 2% 2% 2% 2%;
+    margin: 2rem;
+    border-radius: 30px;
+    background-color: #1e293b;
+    width: 100%;
+    height: 100%;} */
+    
+.container{
+    height: 100vh;
+    overflow-y: scroll;
+    scroll-snap-type: y mandatory;
+
+}
+.page{
+    height: 100vh;
+    scroll-snap-align: start;
+    /* display: flex; */
+    justify-content: center;
+    align-items: center;
+    font-size: 1rem;
+    gap: 2rem;
+    
+}
+.course{
+    display: flex;
+    border-radius: 2px;
+    border-color: aliceblue;
+        gap: 2rem;
+        flex-wrap: wrap;
+        /* margin-top: 20rem; */
+   
+
+}
+.coursess{
+    padding: 3rem;
+    background-color: azure;
+    width: 30rem;
+    height: 17rem;
+         border-radius: 2rem;
+}
+.coursess p{
+    color:#3b82f6 ;
+}
