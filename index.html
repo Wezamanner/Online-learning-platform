@@ -4,35 +4,75 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Online Learning Platform</title>
-<link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div class="container">
-        <div class="page">
-    <div class="heading">
-<div class="account"><img src="#"></div>
-    <ul class="homepageList">
-        <li><a href="#">Home</a></li>
-            <li><a href="#">About</a></li>
-                <li><a href="#"></a></li>
-    </ul>
-    
-    </div>
-    <div class="bigHeading">
-        <p>A Place where You Learn to Change</p>
 
-    </div>
-    </div>
+<div class="container">
+
+    <!-- HOME -->
     <div class="page">
-    <ul class="course list">
-    <div class="coursess"><p></></p></div>
-    <div class="coursess"><p>#</p></div>
-    <div class="coursess"><p>Js</p></div>
-    <div class="coursess"><p>C++</p></div>
-    <div class="coursess"><p>C#</p></div>
-    <div class="coursess"><p>More To Come...</p></div>
-    </ul>
+        <div class="home">
+
+            <ul class="homepageList">
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Course List</a></li>
+                <li><a href="#">About</a></li>
+            </ul>
+
+            <div class="bigHeading">
+                <p>A Place where You Learn to Change</p>
+            </div>
+
+        </div>
     </div>
+
+    <!-- COURSES -->
+    <div class="page">
+        <div class="course">
+            <div class="coursess"><p>HTML</p></div>
+            <div class="coursess"><p>CSS</p></div>
+            <div class="coursess"><p>JS</p></div>
+            <div class="coursess"><p>C++</p></div>
+            <div class="coursess"><p>C#</p></div>
+            <div class="coursess"><p>More To Come...</p></div>
+        </div>
     </div>
+
+    <!-- FOOTER -->
+    <div class="page">
+        <p class="Right">&copy; All Rights Reserved</p>
+    </div>
+
+</div>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+    const cards = document.querySelectorAll(".coursess");
+
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+
+            if (entry.isIntersecting) {
+
+                cards.forEach((card, index) => {
+                    setTimeout(() => {
+                        card.classList.add("show");
+                    }, index * 200); // delay between each card
+                });
+
+            }
+
+        });
+    }, {
+        threshold: 0.3
+    });
+
+    const courseSection = document.querySelector(".course");
+    observer.observe(courseSection);
+
+});
+</script>
+
 </body>
 </html>
